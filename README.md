@@ -1,0 +1,1 @@
+**Lane Line Detection with Deep Learning** uses convolutional neural networks (CNNs) to detect lane markings in road images. The model processes video frames or static images to identify and highlight lane boundaries, enabling autonomous vehicles to navigate roads more safely and efficiently.
